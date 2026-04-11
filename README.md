@@ -1,38 +1,27 @@
-<h1 align="center">Igor Chaves Donega</h1>
-<h3 align="center">Front End Developer from Brazil living in Tokyo</h3>
-<p align="center">Contact: ichaves@live.com</p>
+<div align="center">
 
-<br><br>
+# IGOR CHAVES DONEGA
 
-#### Currently working with:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/chatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/github_copilot-8957E5?style=for-the-badge&logo=github-copilot&logoColor=white)
+### Full Stack Developer • Tokyo - Japan
 
+website: www.igorchaves.com || e-mail: ichaves@live.com
 
+</div>
 
-#### Experienced with:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-<!-- FULL LIST OF BADGES BELLOW --!>
-<!-- https://github.com/Ileriayo/markdown-badges?tab=readme-ov-file -->
+<br>
 
-#### Also contact me on:
-[![Line](https://img.shields.io/badge/Line-00C300?style=for-the-badge&logo=line&logoColor=white)](https://line.me/ti/p/5FTYGwIpal)
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/igor_chaves)
+### Frontend
 
-<!-- <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=ichavesbr&show_icons=true&locale=en&layout=compact" alt="igor-chaves" /></p> -->
-<!-- <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=ichavesbr&show_icons=true&locale=en" alt="igor-chaves" /></p> -->
+![TypeScript](https://img.shields.io/badge/TypeScript-555555?style=for-the-badge&logo=typescript&logoColor=white&labelColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-555555?style=for-the-badge&logo=javascript&logoColor=white&labelColor=B8A800) ![React](https://img.shields.io/badge/React-555555?style=for-the-badge&logo=react&logoColor=white&labelColor=20232A) ![Next.js](https://img.shields.io/badge/Next.js-555555?style=for-the-badge&logo=next.js&logoColor=white&labelColor=000000) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-555555?style=for-the-badge&logo=tailwind-css&logoColor=white&labelColor=38B2AC) 
+
+### Backend
+![Node.js](https://img.shields.io/badge/Node.js-555555?style=for-the-badge&logo=node.js&logoColor=white&labelColor=339933) ![Express](https://img.shields.io/badge/Express-555555?style=for-the-badge&logo=express&logoColor=white&labelColor=404D59) ![REST API](https://img.shields.io/badge/REST_API-555555?style=for-the-badge&logo=fastapi&logoColor=white&labelColor=009688) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-555555?style=for-the-badge&logo=postgresql&logoColor=white&labelColor=316192) ![Prisma](https://img.shields.io/badge/Prisma-555555?style=for-the-badge&logo=prisma&logoColor=white&labelColor=2D3748)
+
+### Deploy & Infrastructure
+![Cloudflare](https://img.shields.io/badge/Cloudflare-555555?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=F38020) ![Railway](https://img.shields.io/badge/Railway-555555?style=for-the-badge&logo=railway&logoColor=white&labelColor=0B0D0E)
+
+### AI & Productivity
+![Claude](https://img.shields.io/badge/Claude-555555?style=for-the-badge&logo=anthropic&logoColor=white&labelColor=D97757) ![ChatGPT](https://img.shields.io/badge/ChatGPT-555555?style=for-the-badge&logo=chatgpt&logoColor=white&labelColor=74AA9C) ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-555555?style=for-the-badge&logo=github-copilot&logoColor=white&labelColor=8957E5)
+
+### Tools & Workflow
+![Git](https://img.shields.io/badge/Git-555555?style=for-the-badge&logo=git&logoColor=white&labelColor=F05033) ![GitHub](https://img.shields.io/badge/GitHub-555555?style=for-the-badge&logo=github&logoColor=white&labelColor=121011) ![NPM](https://img.shields.io/badge/NPM-555555?style=for-the-badge&logo=npm&logoColor=white&labelColor=CB3837) ![VS Code](https://img.shields.io/badge/VS_Code-555555?style=for-the-badge&logo=visualstudiocode&logoColor=white&labelColor=007ACC)
