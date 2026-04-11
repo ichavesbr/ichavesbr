@@ -2,7 +2,7 @@
 
 # IGOR CHAVES DONEGA
 
-### Full Stack Developer • Tokyo - Japan
+### Fullstack Developer • Tokyo - Japan
 
 website: www.igorchaves.com || e-mail: ichaves@live.com
 
